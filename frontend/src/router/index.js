@@ -103,6 +103,7 @@ const router = new VueRouter({
             name:'Home',
             path:'/home',
             component:Home,
+            redirect: { name: 'ReadArticle' },
             meta: { requireAuth: true },
             beforeEnter(to, from, next) {
                 if(from.path === '/hello-world/login') {
